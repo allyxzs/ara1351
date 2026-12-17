@@ -1,0 +1,47 @@
+{
+  "title": "Moonlit Rehearsal",
+  "style": "ballet",
+  "acts": [
+    {
+      "name": "Opening at the barre",
+      "minutes": 8,
+      "mood": "calm",
+      "steps": [
+        "plié",
+        "tendu",
+        "port de bras"
+      ]
+    },
+    {
+      "name": "The Letter",
+      "minutes": 12,
+      "mood": "tension",
+      "steps": [
+        "arabesque",
+        "pirouette",
+        "fall"
+      ]
+    },
+    {
+      "name": "Storm Duet",
+      "minutes": 15,
+      "mood": "climax",
+      "steps": [
+        "lift",
+        "fouetté",
+        "leap",
+        "canon"
+      ]
+    },
+    {
+      "name": "Dawn Finale",
+      "minutes": 10,
+      "mood": "joy",
+      "steps": [
+        "bourrée",
+        "bow",
+        "ensemble"
+      ]
+    }
+  ]
+}
